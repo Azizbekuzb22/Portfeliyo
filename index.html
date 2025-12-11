@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="uz">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Portfolio — Sizning Ismingiz</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+</head>
+<body>
+  <canvas id="bg-canvas" aria-hidden="true"></canvas>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="logo">Aziz Toraqulov</div>
+      <nav class="nav">
+        <a href="#projects">Loyihalar</a>
+        <a href="#about">About</a>
+        <a href="#contact" class="cta">Aloqa</a>
+        <a href="https://github.com/Azizbekuzb22" target="_blank" rel="noopener" class="nav-github">GitHub</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-inner">
+        <div class="hero-left">
+          <h1 class="hero-title">Salom, men <span class="hero-name">Aziz Toraqulov</span> — front-end dizayner va ishlab chiquvchi.</h1>
+          <p class="hero-sub">Men yuqori sifatli interaktiv veb-portfellari yarataman: zamonaviy UI, silliq animatsiyalar va tez yuklanadigan sahifalar. Mening dizaynlarim odamlarga yoqadi va biznes maqsadlariga xizmat qiladi.</p>
+          <p class="hero-contact">Telefon: <a class="tel-link" href="tel:+998990605593">+998 99 060 55 93</a></p>
+          <div class="hero-actions">
+            <a href="#projects" class="btn btn-primary">Loyihalarni ko'rish</a>
+            <a href="#contact" class="btn btn-ghost">Bog'lanish</a>
+          </div>
+        </div>
+        <div class="hero-right">
+          <div class="blob" aria-hidden></div>
+          <img src="../%23robbin.jpg" alt="Aziz photo" class="avatar profile-photo shimmer"/>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects" class="projects">
+      <div class="container">
+        <h2 class="section-title">Tanlangan Loyihalar</h2>
+        <div class="grid cards">
+          <article class="card featured">
+              <div class="featured-preview" aria-hidden>
+                <img class="project-img shimmer" src="../%23robbin.jpg" alt="Project preview"/>
+              </div>
+            <h3>Project Aurora — Interaktiv Dashboard</h3>
+            <p class="muted">React + GSAP + optimizatsiya — real vaqt metriks, chiroyli animatsiyalar va ajoyib UX.</p>
+            <p>Bu loyiha mahsulot jamoasi uchun ma'lumotlar va vizualizatsiyalarni sodda va chiroyli qilib taqdim etadi. Vizual filtrlar, timeline animatsiyalar va mobilga mos dizayn mavjud.</p>
+            <a class="card-link" href="#">Loyiha sahifasi</a>
+          </article>
+          <article class="card">
+            <h3>360° Portfolio</h3>
+            <p class="muted">3D effektlar va silliq scroll animatsiyalari.</p>
+            <a class="card-link" href="#">Batafsil</a>
+          </article>
+          <article class="card">
+            <h3>Landing Page — Konversiya optimizatsiyasi</h3>
+            <p class="muted">Yuqori konversiyaga mo'ljallangan UI va performans.</p>
+            <a class="card-link" href="#">Batafsil</a>
+          </article>
+          <article class="card">
+            <h3>Interaktiv O'yincha UI</h3>
+            <p class="muted">HTML/CSS/JS bilan kichik interaktiv elementlar va animatsiyalar.</p>
+            <a class="card-link" href="#">Batafsil</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="skills" class="skills">
+      <div class="container">
+        <h2 class="section-title">Texnologiyalar</h2>
+        <div class="skills-grid">
+          <div class="skill" data-skill="Python">
+            <svg class="icon" viewBox="0 0 64 64" width="40" height="40" xmlns="http://www.w3.org/2000/svg"><rect rx="8" width="64" height="64" fill="#3776AB"/><text x="50%" y="58%" font-size="26" fill="#fff" font-family="Inter, Arial" font-weight="700" text-anchor="middle">Py</text></svg>
+            <span>Python</span>
+          </div>
+          <div class="skill" data-skill="HTML">
+            <svg class="icon" viewBox="0 0 64 64" width="40" height="40" xmlns="http://www.w3.org/2000/svg"><rect rx="8" width="64" height="64" fill="#E34F26"/><text x="50%" y="58%" font-size="22" fill="#fff" font-family="Inter, Arial" font-weight="800" text-anchor="middle">HTML</text></svg>
+            <span>HTML</span>
+          </div>
+          <div class="skill" data-skill="CSS">
+            <svg class="icon" viewBox="0 0 64 64" width="40" height="40" xmlns="http://www.w3.org/2000/svg"><rect rx="8" width="64" height="64" fill="#1572B6"/><text x="50%" y="58%" font-size="22" fill="#fff" font-family="Inter, Arial" font-weight="800" text-anchor="middle">CSS</text></svg>
+            <span>CSS</span>
+          </div>
+          <div class="skill" data-skill="Java">
+            <svg class="icon" viewBox="0 0 64 64" width="40" height="40" xmlns="http://www.w3.org/2000/svg"><rect rx="8" width="64" height="64" fill="#5382A1"/><text x="50%" y="58%" font-size="20" fill="#fff" font-family="Inter, Arial" font-weight="800" text-anchor="middle">Java</text></svg>
+            <span>Java</span>
+          </div>
+          <div class="skill" data-skill="JavaScript">
+            <svg class="icon" viewBox="0 0 64 64" width="40" height="40" xmlns="http://www.w3.org/2000/svg"><rect rx="8" width="64" height="64" fill="#F7DF1E"/><text x="50%" y="58%" font-size="20" fill="#111" font-family="Inter, Arial" font-weight="800" text-anchor="middle">JS</text></svg>
+            <span>JavaScript</span>
+          </div>
+          <div class="skill" data-skill="React">
+            <svg class="icon" viewBox="0 0 64 64" width="40" height="40" xmlns="http://www.w3.org/2000/svg"><rect rx="8" width="64" height="64" fill="#61DAFB"/><text x="50%" y="58%" font-size="18" fill="#06202a" font-family="Inter, Arial" font-weight="800" text-anchor="middle">React</text></svg>
+            <span>React</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+    <section id="about" class="about">
+      <div class="container">
+        <h2 class="section-title">About</h2>
+        <p id="about-text">Men bir nechta yillik tajribaga ega front-end ishlab chiquvchiman. Asosiy texnologiyalar: HTML, CSS, JavaScript, React va GSAP animatsiyalari. Men interaktiv, performansga yo'naltirilgan UI lar yaratishni yaxshi ko'raman.</p>
+        <p class="contact-line">Telegram: <a id="tg-handle" class="tg-link" href="https://t.me/Azikbo" target="_blank" rel="noopener">@Azikbo</a></p>
+      </div>
+    </section>
+
+    <section id="contact" class="contact">
+      <div class="container">
+        <h2 class="section-title">Bog'lanish</h2>
+        <form class="contact-form" action="#" onsubmit="return false;">
+          <input type="text" placeholder="Ism" required />
+          <input type="email" placeholder="Email" required />
+          <textarea placeholder="Xabaringiz" rows="4"></textarea>
+          <div class="form-actions">
+            <button class="btn btn-primary">Yuborish</button>
+            <a class="btn btn-ghost" href="#">CV yuklab olish</a>
+          </div>
+        </form>
+        <div class="contact-links">
+          <a class="social-link" href="https://t.me/Azikbo" target="_blank" rel="noopener">Telegram: @Azikbo</a>
+          <a class="social-link github-link" href="https://github.com/Azizbekuzb22" target="_blank" rel="noopener">GitHub: Azizbekuzb22</a>
+          <div class="social-phone">Telefon: <a class="tel-link" href="tel:+998990605593">+998 99 060 55 93</a></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">© 2025 Sizning Ism — Barcha huquqlar himoyalangan</div>
+  </footer>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
